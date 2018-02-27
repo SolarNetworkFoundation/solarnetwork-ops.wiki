@@ -1,0 +1,32 @@
+SolarNetwork Foundation hosts a certification authority (CA) for issuing certificates for access to the network. This page lists those public certificates so you can choose to add these to your own certificate trust store and make interacting with SolarNetwork easier.
+
+# Root Certificate
+
+Below is the root (self-signed) certificate used to sign other certificates:
+
+```
+-----BEGIN CERTIFICATE-----
+MIID7zCCAtegAwIBAgIBATANBgkqhkiG9w0BAQsFADBlMRUwEwYDVQQKEwxTb2xh
+ck5ldHdvcmsxLTArBgNVBAsTJFNvbGFyTmV0d29yayBDZXJ0aWZpY2F0aW9uIEF1
+dGhvcml0eTEdMBsGA1UEAxMUU29sYXJOZXR3b3JrIFJvb3QgQ0EwHhcNMTMwMTIw
+MDAxMDEyWhcNMjEwMTIwMDAxMDEyWjBlMRUwEwYDVQQKEwxTb2xhck5ldHdvcmsx
+LTArBgNVBAsTJFNvbGFyTmV0d29yayBDZXJ0aWZpY2F0aW9uIEF1dGhvcml0eTEd
+MBsGA1UEAxMUU29sYXJOZXR3b3JrIFJvb3QgQ0EwggEiMA0GCSqGSIb3DQEBAQUA
+A4IBDwAwggEKAoIBAQC4XWopWuuiObrsnAT5jjekpGHc+/6T+wGhvuJ536+zSkAa
+L6ZaEKtPBrmpEH0VsJd5R8v/WjsZQO0jkajWV2lv+ZB1xqgbf04UqfEE6bfBU5xP
+x1nk/ZUPDB2Ry87hyxwAVh1vz6NIBQgrXd20yfveDwEXH43u9Xt/nNqYQidhG6Fs
+TsE3mvnygWjwl6gdj7dLL078Dn55naQ0VpaTmy+26uAUPK6YV2WippfdCAO3j6X0
+gCEvG/vT9bbZ9HP03znJeofgMbj+ySzAkbGTzWhD0szdUXqXITkWvCH3c8AepCll
+2ZOC5eblDyQ5fVIAYSUafzzBj6+6tYNDitcdHVCfAgMBAAGjgakwgaYwHwYDVR0j
+BBgwFoAUQONYy4tIvomXxbFIwOLrlfjOmCUwDwYDVR0TAQH/BAUwAwEB/zAOBgNV
+HQ8BAf8EBAMCAcYwHQYDVR0OBBYEFEDjWMuLSL6Jl8WxSMDi65X4zpglMEMGCCsG
+AQUFBwEBBDcwNTAzBggrBgEFBQcwAYYnaHR0cDovL2NhLnNvbGFybmV0d29yay5u
+ZXQ6ODA4MC9jYS9vY3NwMA0GCSqGSIb3DQEBCwUAA4IBAQCDYl5b5NFQ4ut7WZqG
+99aLfigP6zHaLp+ltWGBdXacH/jYZRJedsjxLDGOx2UGinbW7ZOTCyuFRBBIAdsS
+KH/84l3KwEM7rK3CODOoeBsA4AlNIaY49NKbETvBDnJOsGfbCaU1fHly7A/G/f0U
+Ftbicaz8MpWWn1LCeJtxQeREnwkHtcToTKlCGAH8SsaAvQ/QoO9EUP/b+IObjQCo
+tVGQBzqOBvefm4GDV2BZY5Zj1QuKZcfy2OSviCGxy4aXsQO0tNo/pgklY0DIc6XK
+Q4GIctOWR07MnGeNzeyogRxfweSy7po7mHb23qK4wJ9tWMKlmdJnrKGHGf+Pazoj
+glzU
+-----END CERTIFICATE-----
+```
