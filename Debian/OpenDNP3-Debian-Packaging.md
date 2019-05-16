@@ -20,10 +20,15 @@ to a new `../debian` directory. Then:
 
 ```sh
 # Build the main package
-$ fpm -s dir -t deb -m 'packaging@solarnetwork.org.nz' --vendor 'SolarNetwork Foundation' \
-	-n opendnp3 -v 2.2.0 --description 'Shared libraries for OpenDNP3' \
+$ fpm -s dir -t deb -m 'packaging@solarnetwork.org.nz' \
+	--vendor 'SolarNetwork Foundation' \
+	-n opendnp3 -v 2.2.0 \
+	--description 'Shared libraries for OpenDNP3' \
 	--license 'Apache License 2.0' \
-	--url https://github.com/automatak/dnp3 -f -C local -d 'libssl1.0.2' --deb-activate noawait \
+	--url https://github.com/automatak/dnp3 \
+	-f -C local \
+	-d 'libssl1.0.2' \
+	--deb-activate noawait \
 	--after-install ../debian/opendnp3.postinst \
 	--before-remove ../debian/opendnp3.prerm \
 	--after-remove ../debian/opendnp3.postrm \
@@ -32,10 +37,13 @@ $ fpm -s dir -t deb -m 'packaging@solarnetwork.org.nz' --vendor 'SolarNetwork Fo
 	usr/lib
 
 # Build the developer package
-$ fpm -s dir -t deb -m 'packaging@solarnetwork.org.nz' --vendor 'SolarNetwork Foundation' \
-	-n opendnp3-dev -v 2.2.0 --description 'Development headers for OpenDNP3' \
+$ fpm -s dir -t deb -m 'packaging@solarnetwork.org.nz' \
+	--vendor 'SolarNetwork Foundation' \
+	-n opendnp3-dev -v 2.2.0 \
+	--description 'Development headers for OpenDNP3' \
 	--license 'Apache License 2.0' \
-	--url https://github.com/automatak/dnp3 -f -C local -d 'libssl1.0-dev' \
+	--url https://github.com/automatak/dnp3 -f -C local \
+	-d 'libssl1.0-dev' \
 	usr/include
 ```
 
