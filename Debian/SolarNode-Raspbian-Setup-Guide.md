@@ -141,6 +141,8 @@ Sooner or later, you'll be presented with a configuration screen for the `locale
 can just immediately hit the **Ok** button. When it then asks if you want to use `dpkg --path-exclude`
 you can also immediately hit the **Yes** button.
 
+![localepurge configuration](images/Debian/localepurge-configuration.png)
+
 At this stage, you might as well go get a 🍩 and ☕️ because it will take a wee while to perform all
 the super hard tasks the script will do on your behalf. You might want to make sure your host
 computer doesn't go to 😴 if you step away, which might stop the script from completing. If that
@@ -166,11 +168,20 @@ Removing swap file /var/swap... OK
 # Now what?
 
 Time to reboot! Only then will the transformation be complete. Gone is the stuffy, boring, plain
-old Raspbian OS; enter the glorious SolarNode OS 🌞! **Note** the Pi will identify itself as 
-`solarnode` on the network from now on. Give it a few minutes to reboot, then you can visit the
-SolarNode GUI via [http://solarnode/](http://solarnode/). Assuming, of course, that you replaced
-your lame router with a sensible one, way back at the start of this guide. 🎉
+old Raspbian OS; enter the glorious SolarNode OS 🌞! 
 
+```sh
+root@solarnode:/var/tmp# reboot
+Connection to raspberrypi closed by remote host.
+Connection to raspberrypi closed.
+```
+
+**Note** the Pi will identify itself as `solarnode` on the network from now on. Give it a few
+minutes to reboot, then you can visit the SolarNode GUI via [http://solarnode/](http://solarnode/).
+Assuming, of course, that you replaced your lame router with a sensible one, way back at the start
+of this guide. 🎉
+
+![SolarNode GUI](images/Debian/solarnode-setup-gui.png)
 
 # Deep dive into script internals
 
