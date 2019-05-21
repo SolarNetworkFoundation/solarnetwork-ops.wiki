@@ -8,10 +8,10 @@ Raspbian OS. This guide is based on the Debian 9 (Stretch) release of Raspbian.
 You'll need the following to follow this guide:
 
  * a host computer with a SD card reader
- * a 2GB SD card
+ * a 2GB SD card (or larger)
  * a Raspberry Pi
  * an ethernet cable and network to connect it to
- * and confidence using the command line
+ * confidence using the command line
  * software lik `git` and `rsync` on your host computer
 
 This guide assumes you are using a Linux based host. The commands are similar if using an OS X based
