@@ -75,7 +75,8 @@ $ git clone https://github.com/SolarNetwork/solarnode-os-images.git
 Take your freshly minted SD card and stick it ~~to~~ in your Pi. Connect the ethernet cable to the
 Pi. Plug in the power cord to the Pi. _It's alive!_ (you should now say, loudly, so others look over
 and wonder what you're on about). Wait a minute or so, and then the Pi should appear on your network.
-Test connectivity to the Pi using `ssh`:
+**Be patient here**, especially on older/slower Pi hardware, as it can take a while for the initial 
+SSH keys to get generated as it boots up. Test connectivity to the Pi using `ssh`:
 
 ```sh
 $ ssh pi@raspberrypi
@@ -138,8 +139,9 @@ root@solarnode:/var/tmp# ./bin/setup-pi.sh
 ```
 
 Sooner or later, you'll be presented with a configuration screen for the `localepurge` package. You
-can just immediately hit the **Ok** button. When it then asks if you want to use `dpkg --path-exclude`
-you can also immediately hit the **Yes** button.
+can just immediately hit the **Ok** button (use <kbd>Tab</kbd> to navigate, <kbd>Space</kbd> to
+select/choose, and <kbd>Return</kbd> to dismiss). When it then asks if you want to use `dpkg
+--path-exclude` you can also immediately hit the **Yes** button.
 
 ![localepurge configuration](images/Debian/localepurge-configuration.png)
 
