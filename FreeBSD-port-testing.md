@@ -23,7 +23,7 @@ OPTIONS_UNSET+= DOCS EXAMPLES TEST
 SNF maintains a [fork of the ports tree][ports-tree-fork] for testing out changes. This can be used with poudriere for testing ports easily. First you must create this ports tree in Poudriere, for example:
 
 ```
-poudriere ports -c -F -f none -M /porters/matt/ports -p development
+poudriere ports -c -m null -M /porters/matt/ports -p development
 ```
 
 This will create the empty directory `/porters/matt/ports` and now we can replace that with a clone of the SNF repo, followed by setting up the `upstream` branch to keep up-to-date with FreeBSD's git repo:
@@ -51,12 +51,15 @@ After making modifications to a port, then `poudriere testport` can build that p
 poudriere testport -j tsdb_dev_111x64 -p development -o databases/timescaledb
 ```
 
+To leave the jail running after the build, i.e. to tweak and or solve build problems, add a `-I`. 
+Or add `-i` to enter the jail in interactive mode.
+
 # Submitting port patch
 
 Patches for ports are submitted into FreeBSD's [Bugzilla][bugzilla] database. A patch can be created from git and attached to the bug report, for example:
 
 ```
-git index diff -p master . >/tmp/timescaledb.diff
+git diff -p master . >/tmp/timescaledb.diff
 ```
 
 
