@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="430 63 1614 1087" width="1614" height="1087">
+  <defs>
+    <linearGradient x1="0" x2="1" id="Gradient" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#51ad5b"/>
+      <stop offset="1" stop-color="#3a8eed"/>
+    </linearGradient>
+    <linearGradient id="Obj_Gradient" xl:href="#Gradient" gradientTransform="translate(873 759) scale(120)"/>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#51ad5b">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_2" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-9 -4 10 8" markerWidth="10" markerHeight="8" color="#51ad5b">
+      <g>
+        <path d="M -8 0 L 0 3 L 0 -3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_3" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#dead26">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_4" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-9 -4 10 8" markerWidth="10" markerHeight="8" color="#dead26">
+      <g>
+        <path d="M -8 0 L 0 3 L 0 -3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_5" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#dead26">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_6" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-9 -4 10 8" markerWidth="10" markerHeight="8" color="#dead26">
+      <g>
+        <path d="M -8 0 L 0 3 L 0 -3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_7" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#666">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_8" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#3a8eed">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_9" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#3a8eed">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_10" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-9 -4 10 8" markerWidth="10" markerHeight="8" color="#3a8eed">
+      <g>
+        <path d="M -8 0 L 0 3 L 0 -3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_11" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#f26077">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_12" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#f26077">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_13" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#ba3a29">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_14" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#ba3a29">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_15" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-9 -4 10 8" markerWidth="10" markerHeight="8" color="#666">
+      <g>
+        <path d="M -8 0 L 0 3 L 0 -3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="Infrastructure" fill="none" stroke-dasharray="none" stroke-opacity="1" fill-opacity="1" stroke="none">
+    <title>Infrastructure</title>
+    <rect fill="white" x="430" y="63" width="1614" height="1087"/>
+    <g id="Infrastructure_BG">
+      <title>BG</title>
+      <g id="Graphic_133">
+        <title>SES</title>
+        <rect x="1703" y="1039" width="170" height="110" fill="#f3f3f3"/>
+        <path d="M 1703 1039 L 1873 1039 L 1873 1149 L 1703 1149 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(1708 1044)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">SES</tspan>
+        </text>
+      </g>
+      <g id="Graphic_134">
+        <title>S3</title>
+        <rect x="1873" y="449" width="160" height="510" fill="#f3f3f3"/>
+        <path d="M 1873 449 L 2033 449 L 2033 959 L 1873 959 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(1878 454)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">S3</tspan>
+        </text>
+      </g>
+      <g id="Graphic_137">
+        <title>GitHub</title>
+        <rect x="713" y="1039" width="480" height="110" fill="#f3f3f3"/>
+        <path d="M 713 1039 L 1193 1039 L 1193 1149 L 713 1149 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(718 1044)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">GitHub</tspan>
+        </text>
+      </g>
+      <g id="Graphic_138">
+        <title>Route53</title>
+        <rect x="1743" y="169" width="160" height="110" fill="#f3f3f3"/>
+        <path d="M 1743 169 L 1903 169 L 1903 279 L 1743 279 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(1748 174)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">Route53</tspan>
+        </text>
+      </g>
+      <g id="Graphic_140">
+        <title>ECS</title>
+        <rect x="1563" y="489" width="170" height="320" fill="#f3f3f3"/>
+        <path d="M 1563 489 L 1733 489 L 1733 809 L 1563 809 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(1568 494)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">ECS</tspan>
+        </text>
+      </g>
+      <g id="Graphic_141">
+        <title>EC2</title>
+        <rect x="473" y="399" width="970" height="580" fill="#f3f3f3"/>
+        <path d="M 473 399 L 1443 399 L 1443 979 L 473 979 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(478 404)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">EC2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_154">
+        <title>CloudFront</title>
+        <rect x="1873" y="319" width="160" height="110" fill="#f3f3f3"/>
+        <path d="M 1873 319 L 2033 319 L 2033 429 L 1873 429 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(1878 324)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">CloudFront</tspan>
+        </text>
+      </g>
+      <g id="Graphic_157">
+        <title>EFS</title>
+        <rect x="473" y="1039" width="160" height="110" fill="#f3f3f3"/>
+        <path d="M 473 1039 L 633 1039 L 633 1149 L 473 1149 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(478 1044)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">EFS</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="Infrastructure_Layer_1">
+      <title>Layer 1</title>
+      <g id="Line_159">
+        <path d="M 493 759 L 463 759 L 463 1019 L 553 1019 L 553 1069" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_2">
+        <text transform="translate(435.2 68.43123)" fill="black">
+          <tspan font-family="Helvetica Now Display" font-weight="bold" font-size="24" fill="black" x="0" y="27">SolarNetwork infrastructure</tspan>
+        </text>
+      </g>
+      <g id="Group_7">
+        <g id="Graphic_5">
+          <path d="M 454.1945 233.33648 C 457.3296 254.92103 475.91076 271.5001 498.36436 271.5 C 523.01597 271.5001 543.0001 251.5161 543 226.86437 C 543.0001 204.41078 526.42095 185.82958 504.8365 182.69451 L 504.9416 182.58945 L 440.502 169 L 454.0913 233.4396 Z" fill="#ff9300"/>
+        </g>
+        <g id="Graphic_4">
+          <text transform="translate(454.289 212.85194)" fill="black">
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="5.656508" y="16">SolarNode</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_8">
+        <g id="Graphic_10">
+          <path d="M 1174.1945 230.83648 C 1177.3296 252.42104 1195.9108 269.0001 1218.3644 269 C 1243.016 269.0001 1263.0001 249.0161 1263 224.36437 C 1263.0001 201.91078 1246.421 183.32958 1224.8365 180.19451 L 1224.9416 180.08945 L 1160.502 166.5 L 1174.0913 230.9396 Z" fill="#ff9300"/>
+        </g>
+        <g id="Graphic_9">
+          <text transform="translate(1174.289 199.85194)" fill="black">
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="10.493508" y="16">Charging</tspan>
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="16.793508" y="37">Station</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_13">
+        <path d="M 1356.6925 230.83648 C 1359.8276 252.42104 1378.4087 269.0001 1400.8623 269 C 1425.514 269.0001 1445.4981 249.0161 1445.498 224.36437 C 1445.4981 201.91078 1428.919 183.32958 1407.3345 180.19451 L 1407.4396 180.08945 L 1343 166.5 L 1356.5893 230.9396 Z" fill="#ff9300"/>
+      </g>
+      <g id="Graphic_12">
+        <text transform="translate(1356.787 201.47671)" fill="black">
+          <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="9.639508" y="16">3rd Party </tspan>
+          <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="26.803508" y="37">App</tspan>
+        </text>
+      </g>
+      <g id="Group_74">
+        <g id="Graphic_16">
+          <path d="M 1546.6925 230.83648 C 1549.8276 252.42104 1568.4087 269.0001 1590.8623 269 C 1615.514 269.0001 1635.498 249.0161 1635.498 224.36437 C 1635.498 201.91078 1618.919 183.32958 1597.3345 180.19451 L 1597.4396 180.08945 L 1533 166.5 L 1546.5893 230.9396 Z" fill="#f26077"/>
+        </g>
+        <g id="Graphic_15">
+          <text transform="translate(1546.787 199.85194)" fill="black">
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="15.253508" y="16">Internal </tspan>
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="19.012508" y="37">Admin</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_171">
+        <title>ECS</title>
+        <rect x="483" y="689" width="150" height="130" fill="#ccc"/>
+        <path d="M 483 689 L 633 689 L 633 819 L 483 819 Z" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+        <text transform="translate(488 694)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="12" fill="#666" x="0" y="13">ECS</tspan>
+        </text>
+      </g>
+      <g id="Graphic_17">
+        <path d="M 513 429 L 753 429 L 723 489 L 543 489 Z" fill="#8ca2bb"/>
+        <path d="M 513 429 L 753 429 L 723 489 L 543 489 Z" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(518 447)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="26.944" y="18">Network Load Balancer</tspan>
+        </text>
+      </g>
+      <g id="Graphic_18">
+        <path d="M 1003 429 L 1243 429 L 1213 489 L 1033 489 Z" fill="#8ca2bb"/>
+        <path d="M 1003 429 L 1243 429 L 1213 489 L 1033 489 Z" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1008 447)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="37.112" y="18">HTTP Load Balancer</tspan>
+        </text>
+      </g>
+      <g id="Graphic_19">
+        <path d="M 593 579 L 713 579 L 703 639 L 603 639 Z" fill="#8ca2bb"/>
+        <path d="M 593 579 L 713 579 L 703 639 L 603 639 Z" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(598 597)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="16.528" y="18">TLS Proxy</tspan>
+        </text>
+      </g>
+      <g id="Graphic_21">
+        <rect x="493" y="729" width="120" height="60" fill="#51ad5b"/>
+        <rect x="493" y="729" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(498 747)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="28.504" y="18">SolarIn</tspan>
+        </text>
+      </g>
+      <g id="Graphic_22">
+        <rect x="693" y="729" width="120" height="60" fill="#51ad5b"/>
+        <rect x="693" y="729" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(698 735)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="28.504" y="18">SolarIn</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="3.912" y="42">MQTT Broker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_23">
+        <rect x="873" y="729" width="120" height="60" fill="url(#Obj_Gradient)"/>
+        <rect x="873" y="729" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(878 735)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="19.464" y="18">SolarFlux </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="3.912" y="42">MQTT Broker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_24">
+        <rect x="493" y="899" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="493" y="899" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(498 905)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="14.264" y="18">Monitoring </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="31.664" y="42">server</tspan>
+        </text>
+      </g>
+      <g id="Graphic_25">
+        <rect x="763" y="899" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="763" y="899" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(768 905)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="12.368" y="18">Primary DB</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="10.264" y="42">(read/write)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <rect x="933" y="899" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="933" y="899" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(938 905)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="13.176" y="18">Replica DB</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="14.616" y="42">(read only)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_27">
+        <rect x="1153" y="729" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1153" y="729" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1158 747)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="28.24" y="18">PKI CA</tspan>
+        </text>
+      </g>
+      <g id="Graphic_29">
+        <rect x="1293" y="839" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1293" y="839" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1298 857)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="1.064" y="18">Billing Service</tspan>
+        </text>
+      </g>
+      <g id="Graphic_31">
+        <rect x="1733" y="1069" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1733" y="1069" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1738 1087)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="34.176" y="18">Email</tspan>
+        </text>
+      </g>
+      <g id="Graphic_32">
+        <rect x="1593" y="729" width="120" height="60" fill="#ba3a29"/>
+        <rect x="1593" y="729" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1598 747)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="17.36" y="18">SolarJobs</tspan>
+        </text>
+      </g>
+      <g id="Graphic_33">
+        <rect x="1593" y="519" width="120" height="60" fill="#3a8eed"/>
+        <rect x="1593" y="519" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1598 537)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="12.24" y="18">SolarQuery</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <rect x="1593" y="619" width="120" height="60" fill="#51ad5b"/>
+        <rect x="1593" y="619" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1598 637)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="17.984" y="18">SolarUser</tspan>
+        </text>
+      </g>
+      <g id="Graphic_35">
+        <rect x="933" y="579" width="120" height="60" fill="#dead26"/>
+        <rect x="933" y="579" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(938 597)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="18.808" y="18">SolarSSH</tspan>
+        </text>
+      </g>
+      <g id="Graphic_38">
+        <rect x="1893" y="879" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1893" y="879" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 885)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="23.792" y="18">DB WAL </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="23.072" y="42">backups</tspan>
+        </text>
+      </g>
+      <g id="Graphic_39">
+        <rect x="1893" y="479" width="120" height="60" fill="#dead26"/>
+        <rect x="1893" y="479" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 485)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="12.096" y="18">Debian Pkg </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="35.096" y="42">Repo</tspan>
+        </text>
+      </g>
+      <g id="Graphic_40">
+        <path d="M 1893 349 L 2013 349 L 1998 409 L 1908 409 Z" fill="#8ca2bb"/>
+        <path d="M 1893 349 L 2013 349 L 1998 409 L 1908 409 Z" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 367)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="37.552" y="18">CDN</tspan>
+        </text>
+      </g>
+      <g id="Line_42">
+        <path d="M 478.8018 266.99612 L 478.8018 389 L 553 389 L 553 419.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_43">
+        <text transform="translate(509.2795 282.31417) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarIn/HTTP</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="26">datum, instructions</tspan>
+        </text>
+      </g>
+      <g id="Line_45">
+        <path d="M 551.62916 237.48345 L 593 237.48345 L 593 419.1" marker-end="url(#FilledArrow_Marker)" marker-start="url(#FilledArrow_Marker_2)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,4.0,1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_44">
+        <text transform="translate(609.40706 237.83644) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarIn/MQTT: datum, instructions</tspan>
+        </text>
+      </g>
+      <g id="Line_47">
+        <path d="M 541.7124 216.1768 L 633 216.1768 L 633 419.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,9.0,1.0,5.0,1.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_46">
+        <text transform="translate(649.39735 218.87827) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarFlux/MQTT: datum</tspan>
+        </text>
+      </g>
+      <g id="Line_49">
+        <path d="M 541.5897 197.16909 L 783 197.16909 L 783 589 L 923.1 589" marker-end="url(#FilledArrow_Marker_3)" marker-start="url(#FilledArrow_Marker_4)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="20.0,5.0,4.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_48">
+        <text transform="translate(799.8345 195.6561) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarSSH/SSH: remote administration</tspan>
+        </text>
+      </g>
+      <g id="Line_51">
+        <path d="M 953 639 L 953 659 L 1583.1 659" marker-end="url(#FilledArrow_Marker_5)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="20.0,5.0,4.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_50">
+        <text transform="translate(957.3288 644.9051)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Authentication</tspan>
+        </text>
+      </g>
+      <g id="Group_52">
+        <g id="Graphic_54">
+          <path d="M 996.6925 230.83648 C 999.8276 252.42104 1018.4087 269.0001 1040.8623 269 C 1065.514 269.0001 1085.4981 249.0161 1085.498 224.36437 C 1085.4981 201.91078 1068.919 183.32958 1047.3345 180.19451 L 1047.4396 180.08945 L 983 166.5 L 996.5893 230.9396 Z" fill="#ff9300"/>
+        </g>
+        <g id="Graphic_53">
+          <text transform="translate(996.787 199.85194)" fill="black">
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="5.656508" y="16">SolarNode </tspan>
+            <tspan font-family="Helvetica Now Text" font-weight="bold" font-size="14" fill="black" x="19.012508" y="37">Admin</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Line_56">
+        <path d="M 979.8946 198.7198 L 973 198.7198 L 973 569.1" marker-end="url(#FilledArrow_Marker_5)" marker-start="url(#FilledArrow_Marker_6)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_55">
+        <text transform="translate(973.238 199.97726) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarSSH/HTTP</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="26">remote administration</tspan>
+        </text>
+      </g>
+      <g id="Line_58">
+        <path d="M 573 489 L 573 559 L 613 559 L 613 569.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_60">
+        <path d="M 603 498.9 L 603 549 L 653 549 L 653 569.1" marker-end="url(#FilledArrow_Marker)" marker-start="url(#FilledArrow_Marker_2)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,4.0,1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_62">
+        <path d="M 633 489 L 633 539 L 693 539 L 693 569.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,9.0,1.0,5.0,1.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Line_63">
+        <path d="M 619.6667 639 L 619.6667 649 L 553 649 L 553 719.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_65">
+        <path d="M 1182.1448 250.45622 L 1182.1448 309 L 1043 309 L 1043 419.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.0,9.0,1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_64">
+        <text transform="translate(1180.1435 253.04497) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">OCPP</tspan>
+        </text>
+      </g>
+      <g id="Line_67">
+        <path d="M 1063 489 L 1063 519 L 743 519 L 743 669 L 593 669 L 593 719.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.0,9.0,1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Line_69">
+        <line x1="622.9" y1="759" x2="683.1" y2="759" marker-end="url(#FilledArrow_Marker)" marker-start="url(#FilledArrow_Marker_2)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,4.0,1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_70">
+        <path d="M 653 648.9 L 653 699 L 713 699 L 713 719.1" marker-end="url(#FilledArrow_Marker)" marker-start="url(#FilledArrow_Marker_2)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,4.0,1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_71">
+        <path d="M 686.3333 639 L 686.3333 689 L 893 689 L 893 719.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,9.0,1.0,5.0,1.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Line_72">
+        <path d="M 553 789 L 553 849 L 783 849 L 783 889.1" marker-end="url(#FilledArrow_Marker)" stroke="#51ad5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_73">
+        <line x1="883" y1="929" x2="923.1" y2="929" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_76">
+        <path d="M 1393 269 L 1393 359 L 1123 359 L 1123 419.1" marker-end="url(#FilledArrow_Marker_8)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_75">
+        <text transform="translate(1390.9987 275.78) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarQuery API</tspan>
+        </text>
+      </g>
+      <g id="Line_78">
+        <path d="M 1364.6428 260.35622 L 1364.6428 352.17107 L 1083 352.17107 L 1083 419.1" marker-end="url(#FilledArrow_Marker_9)" marker-start="url(#FilledArrow_Marker_10)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,9.0,1.0,5.0,1.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_77">
+        <text transform="translate(1362.6415 264.76987) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarFlux API</tspan>
+        </text>
+      </g>
+      <g id="Line_80">
+        <path d="M 1093 489 L 1093 689 L 953 689 L 953 719.1" marker-end="url(#FilledArrow_Marker_9)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,9.0,1.0,5.0,1.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Line_82">
+        <path d="M 1123 489 L 1123 549 L 1583.1 549" marker-end="url(#FilledArrow_Marker_9)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_86">
+        <path d="M 1440.1108 245.64044 L 1447.2215 245.64044 L 1447.2215 389 L 1203 389 L 1203 419.1" marker-end="url(#FilledArrow_Marker_5)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_85">
+        <text transform="translate(1446.0055 269.13623) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarUser API</tspan>
+        </text>
+      </g>
+      <g id="Line_90">
+        <path d="M 1183 489 L 1183 529 L 1483 529 L 1483 629 L 1583.1 629" marker-end="url(#FilledArrow_Marker_5)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_93">
+        <line x1="973" y1="789" x2="973" y2="899" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,9.0,1.0,5.0,1.0,5.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_92">
+        <text transform="translate(970.9987 797.8319) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Authentication</tspan>
+        </text>
+      </g>
+      <g id="Line_95">
+        <path d="M 1561.9024 258.33126 L 1561.9024 439 L 1247.9 439" marker-end="url(#FilledArrow_Marker_11)" stroke="#f26077" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_94">
+        <text transform="translate(1560.6864 268.39838) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">PKI management</tspan>
+        </text>
+      </g>
+      <g id="Line_98">
+        <path d="M 1602.551 267.45398 L 1602.551 277.45398 L 1603 459 L 1237.9 459" marker-end="url(#FilledArrow_Marker_12)" stroke="#f26077" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_97">
+        <text transform="translate(1601.4504 277.22005) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Billing management</tspan>
+        </text>
+      </g>
+      <g id="Line_100">
+        <path d="M 1103 489 L 1103 749 L 1143.1 749" marker-end="url(#FilledArrow_Marker_12)" stroke="#f26077" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_103">
+        <path d="M 1613 679 L 1613 699 L 1523 699 L 1523 849 L 1422.9 849" marker-end="url(#FilledArrow_Marker_3)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_104">
+        <text transform="translate(1538.8112 706.2744) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Billing management</tspan>
+        </text>
+      </g>
+      <g id="Line_109">
+        <path d="M 1593 669 L 1253 669 L 1253 719.1" marker-end="url(#FilledArrow_Marker_5)" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_108">
+        <text transform="translate(1257.9729 667.6545)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Certificate management</tspan>
+        </text>
+      </g>
+      <g id="Line_111">
+        <path d="M 1713 569 L 1743 569 L 1743 949 L 1062.9 949" marker-end="url(#FilledArrow_Marker_9)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_113">
+        <path d="M 1713 549 L 1763 549 L 1763 989 L 863 989 L 863 968.9" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_112">
+        <text transform="translate(1779.4621 553.0175) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Query auditing</tspan>
+        </text>
+      </g>
+      <g id="Line_116">
+        <path d="M 823 959 L 823 999 L 1953 999 L 1953 948.9" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_117">
+        <text transform="translate(1858.8064 985.169)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="7105427e-20" y="11">Publish backups</tspan>
+        </text>
+      </g>
+      <g id="Line_119">
+        <path d="M 1713 669 L 1813 669 L 1813 1059.1" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_118">
+        <text transform="translate(1828 676.74905) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Registration,</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="26">alert emails</tspan>
+        </text>
+      </g>
+      <g id="Line_121">
+        <line x1="1953" y1="409" x2="1953" y2="479" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_122">
+        <rect x="1893" y="559" width="120" height="60" fill="#dead26"/>
+        <rect x="1893" y="559" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 565)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="12.096" y="18">Debian Pkg </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="3.712" y="42">Repo Staging</tspan>
+        </text>
+      </g>
+      <g id="Line_123">
+        <path d="M 1983 409 L 1983 439 L 2023 439 L 2023 579 L 2013 579" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_125">
+        <path d="M 504.931 182.58721 L 504.931 149 L 1953 149 L 1953 349" stroke="#dead26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_124">
+        <text transform="translate(507.69155 150.81347)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Software package management</tspan>
+        </text>
+      </g>
+      <g id="Line_127">
+        <path d="M 1613 789 L 1613 869 L 1422.9 869" marker-end="url(#FilledArrow_Marker_13)" stroke="#ba3a29" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_126">
+        <text transform="translate(1628.8112 812.9064) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Subscription auditing</tspan>
+        </text>
+      </g>
+      <g id="Line_129">
+        <path d="M 1653 789 L 1653 1009 L 803 1009 L 803 968.9" marker-end="url(#FilledArrow_Marker_14)" stroke="#ba3a29" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_128">
+        <text transform="translate(1684.3034 814.5342) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Aggregate calc, datum</tspan>
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="26">import/export, alerts</tspan>
+        </text>
+      </g>
+      <g id="Line_131">
+        <path d="M 1593 779 L 1583 779 L 1583 819 L 1007.9 819 L 1007.9 769 L 1002.9 769" marker-end="url(#FilledArrow_Marker_14)" stroke="#ba3a29" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_130">
+        <text transform="translate(1033.898 801.5745)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Datum publication</tspan>
+        </text>
+      </g>
+      <g id="Graphic_135">
+        <rect x="1893" y="719" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1893" y="719" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 737)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="3.944" y="18">Temp storage</tspan>
+        </text>
+      </g>
+      <g id="Graphic_136">
+        <rect x="733" y="1069" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="733" y="1069" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(738 1075)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="13.248" y="18">Operations </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="6.496" y="42">support repo</tspan>
+        </text>
+      </g>
+      <g id="Graphic_139">
+        <rect x="1763" y="199" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1763" y="199" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1768 217)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="38.064" y="18">DNS</tspan>
+        </text>
+      </g>
+      <g id="Line_142">
+        <path d="M 472.7218 175.79472 L 472.7218 139 L 1863 139 L 1863 199" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Line_143">
+        <path d="M 1015.2198 173.29473 L 1015.2198 139 L 1863 139 L 1863 199" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Line_144">
+        <path d="M 1192.7218 173.29473 L 1192.7218 163.29473 L 1193 139 L 1863 139 L 1863 199" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Line_145">
+        <path d="M 1375.2198 173.29473 L 1375.2198 139 L 1863 139 L 1863 199" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Line_146">
+        <path d="M 1565.2198 173.29473 L 1565.2198 139 L 1863 139 L 1863 199" stroke="#a5a5a5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,9.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_147">
+        <rect x="893" y="1069" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="893" y="1069" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(898 1087)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x=".08" y="18">Developer wiki</tspan>
+        </text>
+      </g>
+      <g id="Graphic_148">
+        <rect x="1053" y="1069" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1053" y="1069" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1058 1087)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="11.568" y="18">Code repos</tspan>
+        </text>
+      </g>
+      <g id="Graphic_150">
+        <path d="M 823 429 L 943 429 L 933 489 L 833 489 Z" fill="#8ca2bb"/>
+        <path d="M 823 429 L 943 429 L 933 489 L 833 489 Z" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(828 435)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="12.24" y="18">SolarQuery </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="33.576" y="42">Proxy</tspan>
+        </text>
+      </g>
+      <g id="Line_152">
+        <path d="M 1356.5783 230.8875 L 1333 230.8875 L 1333 329 L 903 329 L 903 419.1" marker-end="url(#FilledArrow_Marker_9)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_151">
+        <text transform="translate(1330.9987 236.25828) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">SolarQuery API</tspan>
+        </text>
+      </g>
+      <g id="Line_153">
+        <path d="M 916.3333 489 L 916.3333 549 L 1583.1 549" marker-end="url(#FilledArrow_Marker_9)" stroke="#3a8eed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_156">
+        <path d="M 593 959 L 593 1019 L 1793 1019 L 1793 1059.1" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_155">
+        <text transform="translate(595.39226 1003.6503)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Operations alert emails</tspan>
+        </text>
+      </g>
+      <g id="Graphic_158">
+        <rect x="493" y="1069" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="493" y="1069" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(498 1075)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="15.112" y="18">Certificate </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="24.512" y="42">Support</tspan>
+        </text>
+      </g>
+      <g id="Line_160">
+        <path d="M 599.6667 619 L 453 619 L 453 1029 L 533 1029 L 533 1069" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_161">
+        <rect x="1893" y="799" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1893" y="799" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 805)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="13.248" y="18">Operations </tspan>
+          <tspan font-family="Helvetica Now Text" font-size="16" fill="white" x="23.072" y="42">backups</tspan>
+        </text>
+      </g>
+      <g id="Line_163">
+        <path d="M 1713 649 L 1833 649 L 1833 729 L 1883.1 729" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_162">
+        <text transform="translate(1848.3497 644.2398) rotate(90)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">Datum import</tspan>
+        </text>
+      </g>
+      <g id="Line_165">
+        <line x1="1722.9" y1="749" x2="1893" y2="749" marker-start="url(#FilledArrow_Marker_15)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_166">
+        <rect x="1893" y="639" width="120" height="60" fill="#a5a5a5"/>
+        <rect x="1893" y="639" width="120" height="60" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1898 661)" fill="white">
+          <tspan font-family="Helvetica Now Text" font-size="11" fill="white" x="3.5145" y="12">go.solarnetwork.net</tspan>
+        </text>
+      </g>
+      <g id="Line_167">
+        <path d="M 2000.5 399 L 2043 399 L 2043 659 L 2013 659" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_169">
+        <path d="M 1293 869 L 1293 885.3636 L 813 885.3636 L 813 889.1" marker-end="url(#FilledArrow_Marker_7)" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_170">
+        <text transform="translate(438 104)" fill="#666">
+          <tspan font-family="Helvetica Now Text" font-size="10" fill="#666" x="0" y="11">2022.05</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
