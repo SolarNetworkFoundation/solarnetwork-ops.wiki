@@ -1,9 +1,50 @@
-Here are some shell helper functions that are useful for working with the `aws`
-command line interface. The `aws` command is typically provided by a `awscli`
-package. For example on macOS you can install this using Homebrew like
+Here are some shell helper aliases and functions that are useful for working with the `aws` command
+line interface. The `aws` command is typically provided by a `awscli` package. For example on macOS
+you can install this using Homebrew like
 
 ```sh
 brew install awscli
+```
+
+# SSH ignoring host identity
+
+Many SNF SSH-based tools are started on-demand, and their server identity can change each time.
+By default `ssh` clients will store the identity of each server you connect to, and then warn
+you if the server's identity changes. For these SNF tools, that is not desired. You can pass
+arguments to `ssh` to turn off this feature, so it can be handy to create a shell alias, like
+`sshq` (`q` for _quiet_), in your shell configuration. For zsh, for example, edit `~/.zshrc`
+
+```
+alias sshq="ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR"
+```
+
+Then, when you want to ignore SSH's host identity feature, run `sshq` in place of `ssh`.
+
+# AWS CLI profile
+
+The various shell helpers below rely on AWS configuration to work smoothly. By default the
+helpers make use of a profile named `snf`. To configure this profile, edit (or create) a
+`~/.aws/config` file with content like this:
+
+```
+[profile snf]
+region = us-west-2
+```
+
+Then you can save your AWS credentials to the `~/.aws/credentials`. Make sure that file has 
+appropriate permissions, like read/write only for you:
+
+```sh
+touch ~/.aws/credentials
+chmod 600 ~/.aws/credentials
+```
+
+Then add content like this:
+
+```
+[snf]
+aws_access_key_id = ACCESS_KEY_ID_HERE
+aws_secret_access_key = ACCESS_KEY_SECRET_HERE
 ```
 
 # Start/stop ECS service
@@ -20,16 +61,6 @@ sshq -C -p 9023 loctool.internal.solarnetwork.org.nz
 
 # when finished, stop the tool
 snf-ecs-service stop snf-location-tool
-```
-
-The helper assumes an `awscli` profile named `snf` is available, and that is where you can
-configure the AWS credentials so you are not prompted for them every time. Add an entry to
-the `~/.aws/credentials` file like this:
-
-```
-[snf]
-aws_access_key_id = ACCESS_KEY_ID_HERE
-aws_secret_access_key = ACCESS_KEY_SECRET_HERE
 ```
 
 Here is the helper function, known to work in `zsh` on macOS:
