@@ -12,7 +12,8 @@ Many SNF SSH-based tools are started on-demand, and their server identity can ch
 By default `ssh` clients will store the identity of each server you connect to, and then warn
 you if the server's identity changes. For these SNF tools, that is not desired. You can pass
 arguments to `ssh` to turn off this feature, so it can be handy to create a shell alias, like
-`sshq` (`q` for _quiet_), in your shell configuration. For zsh, for example, edit `~/.zshrc`
+`sshq` (`q` for _quiet_), in your shell configuration. For example in zsh, edit `~/.zshrc` to
+add the following:
 
 ```
 alias sshq="ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR"
