@@ -16,7 +16,8 @@ ssh-keygen -t ed25519
 The LRT runs in an ECS service on AWS. The service by default is stopped, to avoid incurring costs.
 When you want to use the LRT, you must start the `snf-location-tool` service first. When done
 using the LRT, you should stop the `snf-location-tool` service again. The 
-[`snf-ecs-service`][snf-ecs-service] shell helper function is the easiest way to accomplish this:
+[`snf-ecs-service`][snf-ecs-service] shell helper function is the easiest way to accomplish this
+(also note the [`sshq`][sshq] alias is used as well):
 
 ```sh
 # start the location request tool
@@ -36,6 +37,8 @@ Access the LRT through SSH to `loctool.internal.solarnetwork.org.nz:9023`, for e
 ```sh
 sshq -C -p 9023 loctool.internal.solarnetwork.org.nz
 ```
+
+> :point_up: **Note** the [`sshq`][sshq] shell alias is used.
 
 # Use
 
@@ -81,3 +84,4 @@ metadata records.
 
 [loc-req-api]: https://github.com/SolarNetwork/solarnetwork/wiki/SolarUser-Location-Request-API
 [snf-ecs-service]: AWS-shell-helpers#startstop-ecs-service
+[sshq]: https://github.com/SolarNetworkFoundation/solarnetwork-ops/wiki/AWS-shell-helpers#ssh-ignoring-host-identity
